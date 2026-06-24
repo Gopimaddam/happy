@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#8e44ad);
+
+    font-family:'Segoe UI',sans-serif;
+
+    padding:30px 15px;
+    overflow-y:auto;
+}
+
+/* Floating hearts */
+body::before{
+    content:"💖 💕 💗 💝";
+    position:fixed;
+    top:100%;
+    left:5%;
+    font-size:35px;
+    opacity:0.25;
+    animation:float 12s linear infinite;
+}
+
+body::after{
+    content:"💞 💖 💓 💕";
+    position:fixed;
+    top:100%;
+    right:5%;
+    font-size:35px;
+    opacity:0.25;
+    animation:float 16s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-120vh);
+    }
+}
+
+.card{
+
+    width:90%;
+    max-width:500px;
+
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(15px);
+
+    border:3px solid rgba(255,255,255,0.4);
+
+    border-radius:30px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.25),
+    0 0 25px rgba(255,255,255,0.3);
+
+    animation:fadeIn 2s ease;
+
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:scale(1.03);
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+
+    color:white;
+
+    font-size:38px;
+
+    text-shadow:
+    0 0 10px #ff3366,
+    0 0 20px #ff3366;
+
+    animation:glow 1.5s infinite alternate;
+}
+
+@keyframes glow{
+
+    from{
+        text-shadow:
+        0 0 10px #ff3366;
+    }
+
+    to{
+
+        text-shadow:
+        0 0 20px white,
+        0 0 40px #ff3366;
+    }
+
+}
+
+.message{
+
+    margin-top:25px;
+
+    color:white;
+
+    font-size:19px;
+
+    line-height:1.9;
+}
+
+.quote{
+
+    margin-top:25px;
+
+    color:#ffe066;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    line-height:1.7;
+}
+
+.footer{
+
+    margin-top:25px;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎂💖 Happy Birthday 💖🎂</h1>
+
+<p class="message">
+<br><br>
+
+On your special day, I wish you endless happiness,
+success, and beautiful moments. 💫<br><br>
+
+🌈 May your dreams become reality.<br>
+
+🦋 May you always stay strong and confident.<br>
+
+⭐ May your smile shine brighter than the stars.<br><br>
+
+❤️ You are special not because you are perfect,
+but because your heart is beautiful
+and your spirit is inspiring.
+
+</p>
+
+<p class="quote">
+
+✨ Believe in yourself.<br>
+
+You are stronger than your struggles,<br>
+
+Braver than your fears,<br>
+
+And destined for greatness. ✨
+
+</p>
+
+<div class="footer">
+
+❤️ Keep Smiling 😊 <br><br>
+
+🌱 Keep Growing <br><br>
+
+✨ Keep Shining ❤️
+
+</div>
+
+</div>
+
+</body>
+</html>
